@@ -1,18 +1,18 @@
 {
-  "asOf": "2026-12-03T08:57:20.176Z",
-  "generatedAtTaipei": "2026年12月3日 下午4:57:20",
+  "asOf": "2026-12-04T01:55:07.070Z",
+  "generatedAtTaipei": "2026年12月4日 上午9:55:07",
   "source": "TWSE OpenAPI、TPEX API、Yahoo Finance chart API（夜盤風險因子）",
-  "universeSize": 1960,
+  "universeSize": 1959,
   "scanned": 240,
   "scanStrategy": "上市成交值前 120 檔 + 上櫃成交值前 120 檔，套用趨勢/型態/價格行為/隔夜風險後取前 7 檔。",
   "overnightContext": {
-    "asOf": "2026-12-03T08:57:16.902Z",
+    "asOf": "2026-12-04T01:55:04.768Z",
     "bias": "risk-on",
-    "marketComposite": -0.05,
-    "techComposite": -1.63,
-    "taiwanComposite": -2.66,
-    "asiaComposite": 2.49,
-    "globalComposite": 0.97,
+    "marketComposite": 0.11,
+    "techComposite": 2.3,
+    "taiwanComposite": -1.24,
+    "asiaComposite": 3.28,
+    "globalComposite": 1.38,
     "groups": {
       "taiwanSentiment": {
         "symbols": [
@@ -193,108 +193,666 @@
     "indices": {
       "sp500": {
         "symbol": "^GSPC",
-        "date": "2026-12-02",
-        "close": 7401.26,
-        "change": -0.04
+        "date": "2026-12-03",
+        "close": 7405.98,
+        "change": 0.06
       },
       "nasdaq": {
         "symbol": "^IXIC",
-        "date": "2026-12-02",
-        "close": 24689.01,
-        "change": -0.45
+        "date": "2026-12-03",
+        "close": 24773.02,
+        "change": 0.34
       },
       "dow": {
         "symbol": "^DJI",
-        "date": "2026-12-02",
-        "close": 51257.32,
-        "change": 0.63
+        "date": "2026-12-03",
+        "close": 51156.87,
+        "change": -0.2
       },
       "sox": {
         "symbol": "^SOX",
-        "date": "2026-12-02",
-        "close": 9626.8,
-        "change": -2.59
+        "date": "2026-12-03",
+        "close": 10002.29,
+        "change": 3.9
       },
       "nikkei": {
         "symbol": "^N225",
-        "date": "2026-12-03",
-        "close": 61609.9,
-        "change": 1.61
+        "date": "2026-12-04",
+        "close": 61815.06,
+        "change": 1.95
       },
       "kospi": {
         "symbol": "^KS11",
-        "date": "2026-12-03",
-        "close": 5518.27,
-        "change": 3.17
+        "date": "2026-12-04",
+        "close": 5635.44,
+        "change": 5.36
       },
       "kosdaq": {
         "symbol": "^KQ11",
-        "date": "2026-12-03",
-        "close": 756.13,
-        "change": 3.27
+        "date": "2026-12-04",
+        "close": 751.46,
+        "change": 2.63
       }
     }
   },
   "marketContext": {
     "markets": {
-      "上市": -2.33,
+      "上市": 1.94,
       "上櫃": 1.87
     },
     "themes": {
-      "semiconductor": -1.51,
-      "broad-market": -0.36,
-      "ai-hardware": -3.67,
-      "memory": -3.68,
-      "powerEquipment": -4.33,
-      "passiveComponents": -2.83,
-      "finance": -0.43
+      "semiconductor": 2.67,
+      "broad-market": 1.86,
+      "ai-hardware": 3.35,
+      "powerEquipment": 2.42,
+      "passiveComponents": 6.51,
+      "memory": 3.42,
+      "finance": 1.57
     }
   },
   "marketCoverage": {
-    "twse": 1089,
+    "twse": 1088,
     "tpex": 871
   },
   "recommendations": [
+    {
+      "code": "2603",
+      "name": "長榮",
+      "market": "上市",
+      "pe": null,
+      "tradeValue": 4714717791,
+      "score": 72,
+      "signal": "等待進場",
+      "latestDate": "2026-12-04",
+      "latestPrice": 266.5,
+      "change5d": 7.03,
+      "change10d": 14.38,
+      "change20d": 8.11,
+      "change60d": 14.38,
+      "metrics": {
+        "ma5": 260.1,
+        "ma10": 254.75,
+        "ma20": 253.3,
+        "ma60": 250.41,
+        "rsi14": 55.6,
+        "macd": 1.96,
+        "volume20d": 19267530,
+        "std20": 0.0322,
+        "std60": 0.027,
+        "avg20TradeValue": 4869835061,
+        "maxRange20": 7.08,
+        "rsv60": 0.824,
+        "intentFactor60": 0.1302,
+        "momentum126_21": 22.17,
+        "nearYearHigh": 0.971,
+        "drawdown20": -1.11,
+        "priceActionScore": 20,
+        "maDeduct": 3,
+        "volumeRatio": 0.15,
+        "support": 230,
+        "resistance": 274.5,
+        "rewardRisk": 0.39,
+        "resistanceRoomPct": 3,
+        "patternScore": 0,
+        "stopPct": 6.4,
+        "strictRisk": false
+      },
+      "patterns": {
+        "score": 0,
+        "bias": "中性",
+        "bullish": [],
+        "bearish": [],
+        "watch": []
+      },
+      "overnight": {
+        "bias": "tailwind",
+        "themes": [
+          "broad-market"
+        ],
+        "marketComposite": 0.11,
+        "techComposite": 2.3,
+        "taiwanComposite": -1.24,
+        "asiaComposite": 3.28,
+        "globalComposite": 1.38,
+        "groupImpacts": {},
+        "soxChange": 3.9,
+        "dowChange": -0.2
+      },
+      "marketFlow": {
+        "themes": [
+          "broad-market"
+        ],
+        "marketMove": 1.94,
+        "themeMove": 1.86,
+        "isHeadwind": false
+      },
+      "sellWarning": {
+        "score": 0,
+        "level": "無",
+        "reasons": [],
+        "action": "暫無明確賣出警告，持續依停損與持有週期管理。"
+      },
+      "reasons": [
+        "價格位於 20 日線上方，且 20 日線高於 60 日線，趨勢偏多。",
+        "價格與 5 日線、20 日線維持多方排列，短中期動能一致。",
+        "流動性足夠，進出場較不容易卡住。",
+        "60 日相對位置 0.82，接近強勢區但仍有空間。",
+        "RSI 55.6 位於健康強勢區。",
+        "MACD 在零軸上方，動能結構偏多。",
+        "價格貼近 20 日線上方，適合順勢回測布局。",
+        "收盤價高於多條均線扣抵值，有利 5/10/20 日線延續上揚。",
+        "均線糾結後向上發散，屬等待表態後的偏多訊號。",
+        "上漲段推進明確且拉回幅度不深，趨勢角度仍偏健康。",
+        "全球股市風險偏好改善（1.38%），有利短線承接。",
+        "日韓股市偏多（3.28%），有利亞洲資金情緒。",
+        "同市場當日平均上漲 1.94%，大盤環境順風。",
+        "同族群當日平均上漲 1.86%，族群資金順風。",
+        "動能(126-21) 22.2%，位於可延續區間。",
+        "接近年高 97.1%，強勢結構完整。"
+      ],
+      "risks": [
+        "短期波動擴大，需降低部位避免情緒盤。",
+        "距離近 25 日壓力只剩 3.0%，追價風險報酬不佳。",
+        "預估風險報酬比不足，需等更靠近支撐才有操作價值。"
+      ],
+      "plan": {
+        "horizon": "建議持有 5 個交易日，若提前達標或轉弱可提早調整。",
+        "entry": "分批區間 NT$ 252.03 - 269.70。優先等回測 5 日線/20 日線或支撐區不破；若走突破，盤中突破近壓 NT$ 274.5 後才觸發，且不要追超過突破價約 6%。本版回測以 5 個交易日節奏為主，不過早被 5 日線洗出。",
+        "takeProfit": "先看 NT$ 273.13；收盤淨報酬曾達 3% 後，若自高點回落 5 個百分點則提前停利，5 天內續強再看 NT$ 273.13。",
+        "stopLoss": "收盤跌破 NT$ 249.50 或走勢轉弱先退，若 2 天內都站不上 5 日線也要主動降部位。",
+        "exitWarning": "偏短打節奏：若在 5 天內沒有延續上攻，先減碼保留現金。 已有獲利時，以約 1% 報酬保護線作為最低停利參考。",
+        "positionSizing": "單筆風險建議控制在總資金 0.9%，以止損幅度 6.4% 推估，單檔資金上限約 14%。"
+      },
+      "backtest": []
+    },
+    {
+      "code": "6446",
+      "name": "藥華藥",
+      "market": "上市",
+      "pe": null,
+      "tradeValue": 2159161405,
+      "score": 72,
+      "signal": "等待進場",
+      "latestDate": "2026-12-04",
+      "latestPrice": 1285,
+      "change5d": 10.78,
+      "change10d": 16.82,
+      "change20d": 1.18,
+      "change60d": -3.02,
+      "metrics": {
+        "ma5": 1258,
+        "ma10": 1197,
+        "ma20": 1241.25,
+        "ma60": 1217.58,
+        "rsi14": 49.2,
+        "macd": 3.85,
+        "volume20d": 3316814,
+        "std20": 0.0482,
+        "std60": 0.0371,
+        "avg20TradeValue": 4138359626,
+        "maxRange20": 10.05,
+        "rsv60": 0.636,
+        "intentFactor60": -0.0171,
+        "momentum126_21": 100.69,
+        "nearYearHigh": 0.811,
+        "drawdown20": -6.88,
+        "priceActionScore": 18,
+        "maDeduct": 3,
+        "volumeRatio": 0.14,
+        "support": 1045,
+        "resistance": 1410,
+        "rewardRisk": 1.7,
+        "resistanceRoomPct": 9.73,
+        "patternScore": 0,
+        "stopPct": 5,
+        "strictRisk": true
+      },
+      "patterns": {
+        "score": 0,
+        "bias": "中性",
+        "bullish": [],
+        "bearish": [],
+        "watch": []
+      },
+      "overnight": {
+        "bias": "tailwind",
+        "themes": [
+          "broad-market"
+        ],
+        "marketComposite": 0.11,
+        "techComposite": 2.3,
+        "taiwanComposite": -1.24,
+        "asiaComposite": 3.28,
+        "globalComposite": 1.38,
+        "groupImpacts": {},
+        "soxChange": 3.9,
+        "dowChange": -0.2
+      },
+      "marketFlow": {
+        "themes": [
+          "broad-market"
+        ],
+        "marketMove": 1.94,
+        "themeMove": 1.86,
+        "isHeadwind": false
+      },
+      "sellWarning": {
+        "score": 9,
+        "level": "低",
+        "reasons": [
+          "反彈量比僅 0.1 倍，缺少放量確認。",
+          "20 日波動偏高，單日回撤風險提高。"
+        ],
+        "action": "提高警戒：保留核心部位，5-10 天內若量價轉弱就先出一半。"
+      },
+      "reasons": [
+        "價格位於 20 日線上方，且 20 日線高於 60 日線，趨勢偏多。",
+        "價格與 5 日線、20 日線維持多方排列，短中期動能一致。",
+        "流動性足夠，進出場較不容易卡住。",
+        "RSI 49.2 位於健康強勢區。",
+        "MACD 在零軸上方，動能結構偏多。",
+        "價格貼近 20 日線上方，適合順勢回測布局。",
+        "站上近期長黑高點，空方壓力區被突破。",
+        "收盤價高於多條均線扣抵值，有利 5/10/20 日線延續上揚。",
+        "拉回上揚 5 日線有撐，符合順勢拉回觀察。",
+        "全球股市風險偏好改善（1.38%），有利短線承接。",
+        "日韓股市偏多（3.28%），有利亞洲資金情緒。",
+        "同市場當日平均上漲 1.94%，大盤環境順風。",
+        "同族群當日平均上漲 1.86%，族群資金順風。",
+        "預估風險報酬比約 1.7，符合先規劃停損再進場。"
+      ],
+      "risks": [
+        "量比 0.14 未放大，上漲缺少成交量確認。",
+        "價格意圖因子 -0.017 偏低，可能是盤整末端。",
+        "短期波動擴大，需降低部位避免情緒盤。",
+        "量比約 0.1 倍，量能不足時突破容易失真。",
+        "動能(126-21) 100.7% 過熱，留意回檔。",
+        "此股屬上櫃、低流動性或高波動條件，需套用更嚴格的進場門檻。"
+      ],
+      "plan": {
+        "horizon": "建議持有 5 個交易日，若提前達標或轉弱可提早調整。",
+        "entry": "分批區間 NT$ 1235.04 - 1300.42。優先等回測 5 日線/20 日線或支撐區不破；若走突破，盤中突破近壓 NT$ 1410 後才觸發，且不要追超過突破價約 6%。本版回測以 5 個交易日節奏為主，不過早被 5 日線洗出。",
+        "takeProfit": "先看 NT$ 1355.67；收盤淨報酬曾達 3% 後，若自高點回落 5 個百分點則提前停利，5 天內續強再看 NT$ 1394.22。",
+        "stopLoss": "收盤跌破 NT$ 1220.75 或走勢轉弱先退，若 2 天內都站不上 5 日線也要主動降部位。",
+        "exitWarning": "偏短打節奏：若在 5 天內沒有延續上攻，先減碼保留現金。 已有獲利時，以約 1% 報酬保護線作為最低停利參考。",
+        "positionSizing": "單筆風險建議控制在總資金 0.7%，以止損幅度 5% 推估，單檔資金上限約 14%。"
+      },
+      "backtest": []
+    },
+    {
+      "code": "1477",
+      "name": "聚陽",
+      "market": "上市",
+      "pe": null,
+      "tradeValue": 1454213696,
+      "score": 72,
+      "signal": "等待進場",
+      "latestDate": "2026-12-04",
+      "latestPrice": 255,
+      "change5d": 8.51,
+      "change10d": 15.91,
+      "change20d": 19.72,
+      "change60d": 30.77,
+      "metrics": {
+        "ma5": 249.8,
+        "ma10": 238.65,
+        "ma20": 229.55,
+        "ma60": 210.51,
+        "rsi14": 72.6,
+        "macd": 11.18,
+        "volume20d": 2703640,
+        "std20": 0.0233,
+        "std60": 0.0175,
+        "avg20TradeValue": 627660248,
+        "maxRange20": 5.83,
+        "rsv60": 0.867,
+        "intentFactor60": 0.4186,
+        "momentum126_21": 0.94,
+        "nearYearHigh": 0.753,
+        "drawdown20": -3.77,
+        "priceActionScore": 18,
+        "maDeduct": 3,
+        "volumeRatio": 0.15,
+        "support": 202.5,
+        "resistance": 266.5,
+        "rewardRisk": 0.35,
+        "resistanceRoomPct": 4.51,
+        "patternScore": 12,
+        "stopPct": 11.3,
+        "strictRisk": false
+      },
+      "patterns": {
+        "score": 12,
+        "bias": "偏多",
+        "bullish": [
+          "上升三角形收斂，接近壓力位，留意放量突破。"
+        ],
+        "bearish": [],
+        "watch": []
+      },
+      "overnight": {
+        "bias": "tailwind",
+        "themes": [
+          "broad-market"
+        ],
+        "marketComposite": 0.11,
+        "techComposite": 2.3,
+        "taiwanComposite": -1.24,
+        "asiaComposite": 3.28,
+        "globalComposite": 1.38,
+        "groupImpacts": {},
+        "soxChange": 3.9,
+        "dowChange": -0.2
+      },
+      "marketFlow": {
+        "themes": [
+          "broad-market"
+        ],
+        "marketMove": 1.94,
+        "themeMove": 1.86,
+        "isHeadwind": false
+      },
+      "sellWarning": {
+        "score": 6,
+        "level": "無",
+        "reasons": [
+          "近 20 日漲幅 19.7% 偏熱，易震盪。"
+        ],
+        "action": "暫無明確賣出警告，持續依停損與持有週期管理。"
+      },
+      "reasons": [
+        "價格位於 20 日線上方，且 20 日線高於 60 日線，趨勢偏多。",
+        "價格與 5 日線、20 日線維持多方排列，短中期動能一致。",
+        "流動性足夠，進出場較不容易卡住。",
+        "價格意圖因子 0.419 偏高，趨勢推進力道充足。",
+        "60 日相對位置 0.87，接近強勢區但仍有空間。",
+        "MACD 在零軸上方，動能結構偏多。",
+        "上升三角形收斂，接近壓力位，留意放量突破。",
+        "回測近期長紅低點附近仍守住，短線防守點明確。",
+        "收盤價高於多條均線扣抵值，有利 5/10/20 日線延續上揚。",
+        "上漲段推進明確且拉回幅度不深，趨勢角度仍偏健康。",
+        "全球股市風險偏好改善（1.38%），有利短線承接。",
+        "日韓股市偏多（3.28%），有利亞洲資金情緒。",
+        "同市場當日平均上漲 1.94%，大盤環境順風。",
+        "同族群當日平均上漲 1.86%，族群資金順風。"
+      ],
+      "risks": [
+        "近 20 日漲幅 19.7% 偏熱，短線震盪風險升高。",
+        "短期波動擴大，需降低部位避免情緒盤。",
+        "預估風險報酬比不足，需等更靠近支撐才有操作價值。"
+      ],
+      "plan": {
+        "horizon": "建議持有 5 個交易日，若提前達標或轉弱可提早調整。",
+        "entry": "分批區間 NT$ 228.40 - 258.06。優先等回測 5 日線/20 日線或支撐區不破；若走突破，盤中突破近壓 NT$ 266.5 後才觸發，且不要追超過突破價約 6%。本版回測以 5 個交易日節奏為主，不過早被 5 日線洗出。",
+        "takeProfit": "先看 NT$ 265.17；收盤淨報酬曾達 3% 後，若自高點回落 5 個百分點則提前停利，5 天內續強再看 NT$ 265.17。",
+        "stopLoss": "收盤跌破 NT$ 226.11 或走勢轉弱先退，若 2 天內都站不上 5 日線也要主動降部位。",
+        "exitWarning": "偏短打節奏：若在 5 天內沒有延續上攻，先減碼保留現金。 已有獲利時，以約 1% 報酬保護線作為最低停利參考。",
+        "positionSizing": "單筆風險建議控制在總資金 1.2%，以止損幅度 11.3% 推估，單檔資金上限約 11%。"
+      },
+      "backtest": []
+    },
+    {
+      "code": "3293",
+      "name": "鈊象",
+      "market": "上櫃",
+      "pe": null,
+      "tradeValue": 1168942000,
+      "score": 72,
+      "signal": "等待進場",
+      "latestDate": "2026-12-04",
+      "latestPrice": 798,
+      "change5d": 2.18,
+      "change10d": 5.84,
+      "change20d": 8.42,
+      "change60d": 12.39,
+      "metrics": {
+        "ma5": 811.8,
+        "ma10": 794,
+        "ma20": 785.1,
+        "ma60": 771.88,
+        "rsi14": 56.4,
+        "macd": 8.43,
+        "volume20d": 1661940,
+        "std20": 0.0242,
+        "std60": 0.0194,
+        "avg20TradeValue": 1310364938,
+        "maxRange20": 5.78,
+        "rsv60": 0.84,
+        "intentFactor60": 0.1418,
+        "momentum126_21": 3.97,
+        "nearYearHigh": 0.974,
+        "drawdown20": -2.44,
+        "priceActionScore": 17,
+        "maDeduct": 3,
+        "volumeRatio": 0.34,
+        "support": 698,
+        "resistance": 831,
+        "rewardRisk": 0.72,
+        "resistanceRoomPct": 4.14,
+        "patternScore": 0,
+        "stopPct": 5,
+        "strictRisk": false
+      },
+      "patterns": {
+        "score": 0,
+        "bias": "中性",
+        "bullish": [],
+        "bearish": [],
+        "watch": []
+      },
+      "overnight": {
+        "bias": "tailwind",
+        "themes": [
+          "broad-market"
+        ],
+        "marketComposite": 0.11,
+        "techComposite": 2.3,
+        "taiwanComposite": -1.24,
+        "asiaComposite": 3.28,
+        "globalComposite": 1.38,
+        "groupImpacts": {},
+        "soxChange": 3.9,
+        "dowChange": -0.2
+      },
+      "marketFlow": {
+        "themes": [
+          "broad-market"
+        ],
+        "marketMove": 1.87,
+        "themeMove": 1.86,
+        "isHeadwind": false
+      },
+      "sellWarning": {
+        "score": 7,
+        "level": "低",
+        "reasons": [
+          "價格跌破 5 日線，短線轉弱。"
+        ],
+        "action": "提高警戒：保留核心部位，5-10 天內若量價轉弱就先出一半。"
+      },
+      "reasons": [
+        "價格位於 20 日線上方，且 20 日線高於 60 日線，趨勢偏多。",
+        "流動性足夠，進出場較不容易卡住。",
+        "近 10 日漲幅 5.8%，動能穩定且不過熱。",
+        "60 日相對位置 0.84，接近強勢區但仍有空間。",
+        "RSI 56.4 位於健康強勢區。",
+        "MACD 在零軸上方，動能結構偏多。",
+        "價格貼近 20 日線上方，適合順勢回測布局。",
+        "收盤價高於多條均線扣抵值，有利 5/10/20 日線延續上揚。",
+        "20 日線附近守穩，中短期防守線明確。",
+        "上漲段推進明確且拉回幅度不深，趨勢角度仍偏健康。",
+        "全球股市風險偏好改善（1.38%），有利短線承接。",
+        "日韓股市偏多（3.28%），有利亞洲資金情緒。",
+        "同市場當日平均上漲 1.87%，大盤環境順風。",
+        "同族群當日平均上漲 1.86%，族群資金順風。",
+        "接近年高 97.4%，強勢結構完整。"
+      ],
+      "risks": [
+        "價格跌破 5 日線，短線節奏可能轉弱。",
+        "短期波動擴大，需降低部位避免情緒盤。",
+        "預估風險報酬比不足，需等更靠近支撐才有操作價值。"
+      ],
+      "plan": {
+        "horizon": "建議持有 5 個交易日，若提前達標或轉弱可提早調整。",
+        "entry": "分批區間 NT$ 781.17 - 807.58。優先等回測 5 日線/20 日線或支撐區不破；若走突破，盤中突破近壓 NT$ 831 後才觸發，且不要追超過突破價約 6%。本版回測以 5 個交易日節奏為主，不過早被 5 日線洗出。",
+        "takeProfit": "先看 NT$ 826.85；收盤淨報酬曾達 3% 後，若自高點回落 5 個百分點則提前停利，5 天內續強再看 NT$ 826.85。",
+        "stopLoss": "收盤跌破 NT$ 758.10 或走勢轉弱先退，若 2 天內都站不上 5 日線也要主動降部位。",
+        "exitWarning": "偏短打節奏：若在 5 天內沒有延續上攻，先減碼保留現金。 已有獲利時，以約 1% 報酬保護線作為最低停利參考。",
+        "positionSizing": "單筆風險建議控制在總資金 1.2%，以止損幅度 5% 推估，單檔資金上限約 24%。"
+      },
+      "backtest": []
+    },
+    {
+      "code": "1569",
+      "name": "濱川",
+      "market": "上櫃",
+      "pe": null,
+      "tradeValue": 535096200,
+      "score": 72,
+      "signal": "等待進場",
+      "latestDate": "2026-12-04",
+      "latestPrice": 88.1,
+      "change5d": 18.57,
+      "change10d": 32.48,
+      "change20d": 12.09,
+      "change60d": 75.5,
+      "metrics": {
+        "ma5": 85.22,
+        "ma10": 78.63,
+        "ma20": 83.32,
+        "ma60": 75.55,
+        "rsi14": 50.4,
+        "macd": 0.64,
+        "volume20d": 6403282,
+        "std20": 0.0699,
+        "std60": 0.0542,
+        "avg20TradeValue": 580718604,
+        "maxRange20": 11.76,
+        "rsv60": 0.705,
+        "intentFactor60": 0.2896,
+        "momentum126_21": 31.75,
+        "nearYearHigh": 0.843,
+        "drawdown20": -15.69,
+        "priceActionScore": 12,
+        "maDeduct": 3,
+        "volumeRatio": 0.33,
+        "support": 61.5,
+        "resistance": 109,
+        "rewardRisk": 1.7,
+        "resistanceRoomPct": 23.72,
+        "patternScore": 0,
+        "stopPct": 6.8,
+        "strictRisk": true
+      },
+      "patterns": {
+        "score": 0,
+        "bias": "中性",
+        "bullish": [],
+        "bearish": [],
+        "watch": []
+      },
+      "overnight": {
+        "bias": "tailwind",
+        "themes": [
+          "broad-market"
+        ],
+        "marketComposite": 0.11,
+        "techComposite": 2.3,
+        "taiwanComposite": -1.24,
+        "asiaComposite": 3.28,
+        "globalComposite": 1.38,
+        "groupImpacts": {},
+        "soxChange": 3.9,
+        "dowChange": -0.2
+      },
+      "marketFlow": {
+        "themes": [
+          "broad-market"
+        ],
+        "marketMove": 1.87,
+        "themeMove": 1.86,
+        "isHeadwind": false
+      },
+      "sellWarning": {
+        "score": 4,
+        "level": "無",
+        "reasons": [
+          "20 日波動偏高，單日回撤風險提高。"
+        ],
+        "action": "暫無明確賣出警告，持續依停損與持有週期管理。"
+      },
+      "reasons": [
+        "價格位於 20 日線上方，且 20 日線高於 60 日線，趨勢偏多。",
+        "價格與 5 日線、20 日線維持多方排列，短中期動能一致。",
+        "流動性足夠，進出場較不容易卡住。",
+        "價格意圖因子 0.290 偏高，趨勢推進力道充足。",
+        "RSI 50.4 位於健康強勢區。",
+        "MACD 在零軸上方，動能結構偏多。",
+        "價格貼近 20 日線上方，適合順勢回測布局。",
+        "收盤價高於多條均線扣抵值，有利 5/10/20 日線延續上揚。",
+        "上漲段推進明確且拉回幅度不深，趨勢角度仍偏健康。",
+        "全球股市風險偏好改善（1.38%），有利短線承接。",
+        "日韓股市偏多（3.28%），有利亞洲資金情緒。",
+        "同市場當日平均上漲 1.87%，大盤環境順風。",
+        "同族群當日平均上漲 1.86%，族群資金順風。",
+        "動能(126-21) 31.8%，位於可延續區間。",
+        "預估風險報酬比約 1.7，符合先規劃停損再進場。"
+      ],
+      "risks": [
+        "短期波動擴大，需降低部位避免情緒盤。",
+        "近 20 日回檔 -15.7%，波動風險提高。",
+        "此股屬上櫃、低流動性或高波動條件，需套用更嚴格的進場門檻。"
+      ],
+      "plan": {
+        "horizon": "建議持有 5 個交易日，若提前達標或轉弱可提早調整。",
+        "entry": "分批區間 NT$ 82.90 - 89.16。優先等回測 5 日線/20 日線或支撐區不破；若走突破，盤中突破近壓 NT$ 109 後才觸發，且不要追超過突破價約 6%。本版回測以 5 個交易日節奏為主，不過早被 5 日線洗出。",
+        "takeProfit": "先看 NT$ 94.73；收盤淨報酬曾達 3% 後，若自高點回落 5 個百分點則提前停利，5 天內續強再看 NT$ 98.35。",
+        "stopLoss": "收盤跌破 NT$ 82.07 或走勢轉弱先退，若 2 天內都站不上 5 日線也要主動降部位。",
+        "exitWarning": "偏短打節奏：若在 5 天內沒有延續上攻，先減碼保留現金。 已有獲利時，以約 1% 報酬保護線作為最低停利參考。",
+        "positionSizing": "單筆風險建議控制在總資金 0.7%，以止損幅度 6.8% 推估，單檔資金上限約 10%。"
+      },
+      "backtest": []
+    },
     {
       "code": "2468",
       "name": "華經",
       "market": "上市",
       "pe": null,
-      "tradeValue": 2281557001,
-      "score": 72,
+      "tradeValue": 3221735865,
+      "score": 68,
       "signal": "等待進場",
-      "latestDate": "2026-12-03",
-      "latestPrice": 75.7,
-      "change5d": 22.29,
-      "change10d": 20.35,
-      "change20d": 28.31,
-      "change60d": 123.3,
+      "latestDate": "2026-12-04",
+      "latestPrice": 83.2,
+      "change5d": 34.41,
+      "change10d": 20.41,
+      "change20d": 38.21,
+      "change60d": 148.36,
       "metrics": {
-        "ma5": 68.92,
-        "ma10": 66.97,
-        "ma20": 67.67,
-        "ma60": 53.46,
-        "rsi14": 51.2,
-        "macd": 3.67,
-        "volume20d": 43199029,
-        "std20": 0.0643,
-        "std60": 0.0564,
-        "avg20TradeValue": 2888668197,
-        "maxRange20": 21.66,
-        "rsv60": 0.88,
-        "intentFactor60": 0.4529,
-        "momentum126_21": 77.78,
-        "nearYearHigh": 0.928,
-        "drawdown20": -7.23,
-        "priceActionScore": 24,
+        "ma5": 73.18,
+        "ma10": 68.38,
+        "ma20": 68.82,
+        "ma60": 54.29,
+        "rsi14": 51.3,
+        "macd": 4.62,
+        "volume20d": 41625737,
+        "std20": 0.0669,
+        "std60": 0.0573,
+        "avg20TradeValue": 2807965985,
+        "maxRange20": 16.37,
+        "rsv60": 1,
+        "intentFactor60": 0.5281,
+        "momentum126_21": 73.53,
+        "nearYearHigh": 1,
+        "drawdown20": 0,
+        "priceActionScore": 18,
         "maDeduct": 3,
-        "volumeRatio": 1.01,
+        "volumeRatio": 0.29,
         "support": 53.1,
         "resistance": 82.1,
-        "rewardRisk": 0.66,
-        "resistanceRoomPct": 8.45,
+        "rewardRisk": 1.7,
+        "resistanceRoomPct": -1.32,
         "patternScore": 24,
-        "stopPct": 11.9,
+        "stopPct": 18.5,
         "strictRisk": true
       },
       "patterns": {
@@ -308,496 +866,35 @@
         "watch": []
       },
       "overnight": {
-        "bias": "neutral",
+        "bias": "tailwind",
         "themes": [
           "broad-market"
         ],
-        "marketComposite": -0.05,
-        "techComposite": -1.63,
-        "taiwanComposite": -2.66,
-        "asiaComposite": 2.49,
-        "globalComposite": 0.97,
+        "marketComposite": 0.11,
+        "techComposite": 2.3,
+        "taiwanComposite": -1.24,
+        "asiaComposite": 3.28,
+        "globalComposite": 1.38,
         "groupImpacts": {},
-        "soxChange": -2.59,
-        "dowChange": 0.63
+        "soxChange": 3.9,
+        "dowChange": -0.2
       },
       "marketFlow": {
         "themes": [
           "broad-market"
         ],
-        "marketMove": -2.33,
-        "themeMove": -0.36,
-        "isHeadwind": true
-      },
-      "sellWarning": {
-        "score": 10,
-        "level": "低",
-        "reasons": [
-          "近 20 日漲幅 28.3% 偏熱，易震盪。",
-          "20 日波動偏高，單日回撤風險提高。"
-        ],
-        "action": "提高警戒：保留核心部位，5-10 天內若量價轉弱就先出一半。"
-      },
-      "reasons": [
-        "價格位於 20 日線上方，且 20 日線高於 60 日線，趨勢偏多。",
-        "價格與 5 日線、20 日線維持多方排列，短中期動能一致。",
-        "流動性足夠，進出場較不容易卡住。",
-        "價格意圖因子 0.453 偏高，趨勢推進力道充足。",
-        "60 日相對位置 0.88，接近強勢區但仍有空間。",
-        "RSI 51.2 位於健康強勢區。",
-        "MACD 在零軸上方，動能結構偏多。",
-        "W 底（雙底）成形且突破頸線，屬偏多訊號。",
-        "下降楔形突破，偏向跌深反彈或趨勢反轉。",
-        "站上近期長黑高點，空方壓力區被突破。",
-        "收盤價高於多條均線扣抵值，有利 5/10/20 日線延續上揚。",
-        "均線糾結後向上發散，屬等待表態後的偏多訊號。",
-        "拉回上揚 5 日線有撐，符合順勢拉回觀察。",
-        "20 日線附近守穩，中短期防守線明確。",
-        "上漲段推進明確且拉回幅度不深，趨勢角度仍偏健康。",
-        "日韓股市偏多（2.49%），有利亞洲資金情緒。",
-        "動能(126-21) 77.8%，位於可延續區間。",
-        "接近年高 92.8%，強勢結構完整。"
-      ],
-      "risks": [
-        "近 20 日漲幅 28.3% 偏熱，短線震盪風險升高。",
-        "台股 ADR/ETF 夜盤情緒偏弱（-2.66%），隔日台股開盤承壓。",
-        "同市場當日平均下跌 -2.33%，大盤環境逆風。",
-        "此股屬上櫃、低流動性或高波動條件，需套用更嚴格的進場門檻。",
-        "20 日波動或單日振幅過大，容易出現假突破與停損擴大。",
-        "預估風險報酬比不足，需等更靠近支撐才有操作價值。"
-      ],
-      "plan": {
-        "horizon": "建議持有 5 個交易日，若提前達標或轉弱可提早調整。",
-        "entry": "分批區間 NT$ 67.33 - 76.61。優先等回測 5 日線/20 日線或支撐區不破；若走突破，盤中突破近壓 NT$ 82.1 後才觸發，且不要追超過突破價約 6%。本版回測以 5 個交易日節奏為主，不過早被 5 日線洗出。",
-        "takeProfit": "先看 NT$ 81.69；收盤淨報酬曾達 3% 後，若自高點回落 5 個百分點則提前停利，5 天內續強再看 NT$ 81.69。",
-        "stopLoss": "收盤跌破 NT$ 66.65 或走勢轉弱先退，若 2 天內都站不上 5 日線也要主動降部位。",
-        "exitWarning": "偏短打節奏：若在 5 天內沒有延續上攻，先減碼保留現金。 已有獲利時，以約 1% 報酬保護線作為最低停利參考。",
-        "positionSizing": "單筆風險建議控制在總資金 0.7%，以止損幅度 11.9% 推估，單檔資金上限約 8%。"
-      },
-      "backtest": []
-    },
-    {
-      "code": "4174",
-      "name": "浩鼎",
-      "market": "上櫃",
-      "pe": null,
-      "tradeValue": 155737900,
-      "score": 72,
-      "signal": "等待進場",
-      "latestDate": "2026-12-03",
-      "latestPrice": 71.2,
-      "change5d": 19.46,
-      "change10d": 2.01,
-      "change20d": 51.65,
-      "change60d": 184.23,
-      "metrics": {
-        "ma5": 67.8,
-        "ma10": 66.24,
-        "ma20": 65.33,
-        "ma60": 49.75,
-        "rsi14": 54.8,
-        "macd": 4.3,
-        "volume20d": 1624155,
-        "std20": 0.0722,
-        "std60": 0.0581,
-        "avg20TradeValue": 104558280,
-        "maxRange20": 21.97,
-        "rsv60": 0.865,
-        "intentFactor60": 0.6303,
-        "momentum126_21": 32.28,
-        "nearYearHigh": 0.908,
-        "drawdown20": -9.18,
-        "priceActionScore": 23,
-        "maDeduct": 3,
-        "volumeRatio": 1.43,
-        "support": 43,
-        "resistance": 83,
-        "rewardRisk": 1.66,
-        "resistanceRoomPct": 16.57,
-        "patternScore": 0,
-        "stopPct": 9.6,
-        "strictRisk": true
-      },
-      "patterns": {
-        "score": 0,
-        "bias": "中性",
-        "bullish": [],
-        "bearish": [],
-        "watch": []
-      },
-      "overnight": {
-        "bias": "neutral",
-        "themes": [
-          "broad-market"
-        ],
-        "marketComposite": -0.05,
-        "techComposite": -1.63,
-        "taiwanComposite": -2.66,
-        "asiaComposite": 2.49,
-        "globalComposite": 0.97,
-        "groupImpacts": {},
-        "soxChange": -2.59,
-        "dowChange": 0.63
-      },
-      "marketFlow": {
-        "themes": [
-          "broad-market"
-        ],
-        "marketMove": 1.87,
-        "themeMove": -0.36,
+        "marketMove": 1.94,
+        "themeMove": 1.86,
         "isHeadwind": false
       },
       "sellWarning": {
-        "score": 10,
-        "level": "低",
-        "reasons": [
-          "近 20 日漲幅 51.7% 偏熱，易震盪。",
-          "20 日波動偏高，單日回撤風險提高。"
-        ],
-        "action": "提高警戒：保留核心部位，5-10 天內若量價轉弱就先出一半。"
-      },
-      "reasons": [
-        "價格位於 20 日線上方，且 20 日線高於 60 日線，趨勢偏多。",
-        "價格與 5 日線、20 日線維持多方排列，短中期動能一致。",
-        "流動性足夠，進出場較不容易卡住。",
-        "價格意圖因子 0.630 偏高，趨勢推進力道充足。",
-        "60 日相對位置 0.87，接近強勢區但仍有空間。",
-        "RSI 54.8 位於健康強勢區。",
-        "MACD 在零軸上方，動能結構偏多。",
-        "成交量高於 20 日均量，突破可信度提升。",
-        "收盤價高於多條均線扣抵值，有利 5/10/20 日線延續上揚。",
-        "拉回上揚 5 日線有撐，符合順勢拉回觀察。",
-        "20 日線附近守穩，中短期防守線明確。",
-        "上漲段推進明確且拉回幅度不深，趨勢角度仍偏健康。",
-        "日韓股市偏多（2.49%），有利亞洲資金情緒。",
-        "同市場當日平均上漲 1.87%，大盤環境順風。",
-        "動能(126-21) 32.3%，位於可延續區間。",
-        "接近年高 90.8%，強勢結構完整。",
-        "預估風險報酬比約 1.7，符合先規劃停損再進場。"
-      ],
-      "risks": [
-        "近 20 日漲幅 51.7% 偏熱，短線震盪風險升高。",
-        "短期波動擴大，需降低部位避免情緒盤。",
-        "台股 ADR/ETF 夜盤情緒偏弱（-2.66%），隔日台股開盤承壓。",
-        "近 20 日回檔 -9.2%，波動風險提高。",
-        "此股屬上櫃、低流動性或高波動條件，需套用更嚴格的進場門檻。",
-        "20 日波動或單日振幅過大，容易出現假突破與停損擴大。"
-      ],
-      "plan": {
-        "horizon": "建議持有 5 個交易日，若提前達標或轉弱可提早調整。",
-        "entry": "分批區間 NT$ 65.01 - 72.05。優先等回測 5 日線/20 日線或支撐區不破；若走突破，盤中突破近壓 NT$ 83 後才觸發，且不要追超過突破價約 6%。本版回測以 5 個交易日節奏為主，不過早被 5 日線洗出。",
-        "takeProfit": "先看 NT$ 78.73；收盤淨報酬曾達 3% 後，若自高點回落 5 個百分點則提前停利，5 天內續強再看 NT$ 82.58。",
-        "stopLoss": "收盤跌破 NT$ 64.35 或走勢轉弱先退，若 2 天內都站不上 5 日線也要主動降部位。",
-        "exitWarning": "偏短打節奏：若在 5 天內沒有延續上攻，先減碼保留現金。 已有獲利時，以約 1% 報酬保護線作為最低停利參考。",
-        "positionSizing": "單筆風險建議控制在總資金 0.7%，以止損幅度 9.6% 推估，單檔資金上限約 8%。"
-      },
-      "backtest": []
-    },
-    {
-      "code": "2603",
-      "name": "長榮",
-      "market": "上市",
-      "pe": null,
-      "tradeValue": 9040091105,
-      "score": 69,
-      "signal": "等待進場",
-      "latestDate": "2026-12-03",
-      "latestPrice": 269.5,
-      "change5d": 6.1,
-      "change10d": 9.11,
-      "change20d": 4.05,
-      "change60d": 15.67,
-      "metrics": {
-        "ma5": 256.6,
-        "ma10": 251.4,
-        "ma20": 252.3,
-        "ma60": 249.85,
-        "rsi14": 57.2,
-        "macd": 1.14,
-        "volume20d": 19995993,
-        "std20": 0.0341,
-        "std60": 0.0269,
-        "avg20TradeValue": 5047002875,
-        "maxRange20": 7.08,
-        "rsv60": 0.89,
-        "intentFactor60": 0.1433,
-        "momentum126_21": 28.85,
-        "nearYearHigh": 0.982,
-        "drawdown20": 0,
-        "priceActionScore": 24,
-        "maDeduct": 3,
-        "volumeRatio": 0.89,
-        "support": 230,
-        "resistance": 274.5,
-        "rewardRisk": 0.17,
-        "resistanceRoomPct": 1.86,
-        "patternScore": 0,
-        "stopPct": 7.8,
-        "strictRisk": false
-      },
-      "patterns": {
-        "score": 0,
-        "bias": "中性",
-        "bullish": [],
-        "bearish": [],
-        "watch": []
-      },
-      "overnight": {
-        "bias": "neutral",
-        "themes": [
-          "broad-market"
-        ],
-        "marketComposite": -0.05,
-        "techComposite": -1.63,
-        "taiwanComposite": -2.66,
-        "asiaComposite": 2.49,
-        "globalComposite": 0.97,
-        "groupImpacts": {},
-        "soxChange": -2.59,
-        "dowChange": 0.63
-      },
-      "marketFlow": {
-        "themes": [
-          "broad-market"
-        ],
-        "marketMove": -2.33,
-        "themeMove": -0.36,
-        "isHeadwind": true
-      },
-      "sellWarning": {
-        "score": 5,
-        "level": "無",
-        "reasons": [
-          "反彈量比僅 0.9 倍，缺少放量確認。"
-        ],
-        "action": "暫無明確賣出警告，持續依停損與持有週期管理。"
-      },
-      "reasons": [
-        "價格位於 20 日線上方，且 20 日線高於 60 日線，趨勢偏多。",
-        "價格與 5 日線、20 日線維持多方排列，短中期動能一致。",
-        "流動性足夠，進出場較不容易卡住。",
-        "近 10 日漲幅 9.1%，動能穩定且不過熱。",
-        "60 日相對位置 0.89，接近強勢區但仍有空間。",
-        "RSI 57.2 位於健康強勢區。",
-        "MACD 在零軸上方，動能結構偏多。",
-        "價格貼近 20 日線上方，適合順勢回測布局。",
-        "收盤價高於多條均線扣抵值，有利 5/10/20 日線延續上揚。",
-        "均線糾結後向上發散，屬等待表態後的偏多訊號。",
-        "拉回上揚 5 日線有撐，符合順勢拉回觀察。",
-        "20 日線附近守穩，中短期防守線明確。",
-        "日韓股市偏多（2.49%），有利亞洲資金情緒。",
-        "動能(126-21) 28.8%，位於可延續區間。"
-      ],
-      "risks": [
-        "量比 0.89 未放大，上漲缺少成交量確認。",
-        "短期波動擴大，需降低部位避免情緒盤。",
-        "距離近 25 日壓力只剩 1.9%，追價風險報酬不佳。",
-        "台股 ADR/ETF 夜盤情緒偏弱（-2.66%），隔日台股開盤承壓。",
-        "同市場當日平均下跌 -2.33%，大盤環境逆風。",
-        "預估風險報酬比不足，需等更靠近支撐才有操作價值。"
-      ],
-      "plan": {
-        "horizon": "建議持有 5 個交易日，若提前達標或轉弱可提早調整。",
-        "entry": "分批區間 NT$ 251.04 - 272.73。優先等回測 5 日線/20 日線或支撐區不破；若走突破，盤中突破近壓 NT$ 274.5 後才觸發，且不要追超過突破價約 6%。本版回測以 5 個交易日節奏為主，不過早被 5 日線洗出。",
-        "takeProfit": "先看 NT$ 273.13；收盤淨報酬曾達 3% 後，若自高點回落 5 個百分點則提前停利，5 天內續強再看 NT$ 273.13。",
-        "stopLoss": "收盤跌破 NT$ 248.52 或走勢轉弱先退，若 2 天內都站不上 5 日線也要主動降部位。",
-        "exitWarning": "偏短打節奏：若在 5 天內沒有延續上攻，先減碼保留現金。 已有獲利時，以約 1% 報酬保護線作為最低停利參考。",
-        "positionSizing": "單筆風險建議控制在總資金 0.9%，以止損幅度 7.8% 推估，單檔資金上限約 12%。"
-      },
-      "backtest": []
-    },
-    {
-      "code": "3293",
-      "name": "鈊象",
-      "market": "上櫃",
-      "pe": null,
-      "tradeValue": 1168942000,
-      "score": 68,
-      "signal": "等待進場",
-      "latestDate": "2026-12-03",
-      "latestPrice": 816,
-      "change5d": 4.08,
-      "change10d": 3.03,
-      "change20d": 7.37,
-      "change60d": 15.09,
-      "metrics": {
-        "ma5": 808.4,
-        "ma10": 789.6,
-        "ma20": 782,
-        "ma60": 770.42,
-        "rsi14": 54.5,
-        "macd": 8.96,
-        "volume20d": 1752147,
-        "std20": 0.0248,
-        "std60": 0.0191,
-        "avg20TradeValue": 1375386062,
-        "maxRange20": 6.59,
-        "rsv60": 0.984,
-        "intentFactor60": 0.1769,
-        "momentum126_21": 5.56,
-        "nearYearHigh": 0.996,
-        "drawdown20": -0.24,
-        "priceActionScore": 14,
-        "maDeduct": 3,
-        "volumeRatio": 0.87,
-        "support": 698,
-        "resistance": 831,
-        "rewardRisk": 0.24,
-        "resistanceRoomPct": 1.84,
-        "patternScore": 12,
-        "stopPct": 5.6,
-        "strictRisk": false
-      },
-      "patterns": {
-        "score": 12,
-        "bias": "偏多",
-        "bullish": [
-          "上升三角形收斂，接近壓力位，留意放量突破。"
-        ],
-        "bearish": [],
-        "watch": []
-      },
-      "overnight": {
-        "bias": "neutral",
-        "themes": [
-          "broad-market"
-        ],
-        "marketComposite": -0.05,
-        "techComposite": -1.63,
-        "taiwanComposite": -2.66,
-        "asiaComposite": 2.49,
-        "globalComposite": 0.97,
-        "groupImpacts": {},
-        "soxChange": -2.59,
-        "dowChange": 0.63
-      },
-      "marketFlow": {
-        "themes": [
-          "broad-market"
-        ],
-        "marketMove": 1.87,
-        "themeMove": -0.36,
-        "isHeadwind": false
-      },
-      "sellWarning": {
-        "score": 7,
-        "level": "低",
-        "reasons": [
-          "60 日相對位置 0.98 偏高，靠近短線高位。"
-        ],
-        "action": "提高警戒：保留核心部位，5-10 天內若量價轉弱就先出一半。"
-      },
-      "reasons": [
-        "價格位於 20 日線上方，且 20 日線高於 60 日線，趨勢偏多。",
-        "價格與 5 日線、20 日線維持多方排列，短中期動能一致。",
-        "流動性足夠，進出場較不容易卡住。",
-        "近 10 日漲幅 3.0%，動能穩定且不過熱。",
-        "RSI 54.5 位於健康強勢區。",
-        "MACD 在零軸上方，動能結構偏多。",
-        "價格貼近 20 日線上方，適合順勢回測布局。",
-        "上升三角形收斂，接近壓力位，留意放量突破。",
-        "收盤價高於多條均線扣抵值，有利 5/10/20 日線延續上揚。",
-        "均線糾結後向上發散，屬等待表態後的偏多訊號。",
-        "日韓股市偏多（2.49%），有利亞洲資金情緒。",
-        "同市場當日平均上漲 1.87%，大盤環境順風。"
-      ],
-      "risks": [
-        "60 日相對位置 0.98 過高，留意拉回風險。",
-        "短期波動擴大，需降低部位避免情緒盤。",
-        "距離近 25 日壓力只剩 1.8%，追價風險報酬不佳。",
-        "台股 ADR/ETF 夜盤情緒偏弱（-2.66%），隔日台股開盤承壓。",
-        "預估風險報酬比不足，需等更靠近支撐才有操作價值。"
-      ],
-      "plan": {
-        "horizon": "建議持有 5 個交易日，若提前達標或轉弱可提早調整。",
-        "entry": "分批區間 NT$ 778.09 - 825.79。優先等回測 5 日線/20 日線或支撐區不破；若走突破，盤中突破近壓 NT$ 831 後才觸發，且不要追超過突破價約 6%。本版回測以 5 個交易日節奏為主，不過早被 5 日線洗出。",
-        "takeProfit": "先看 NT$ 826.85；收盤淨報酬曾達 3% 後，若自高點回落 5 個百分點則提前停利，5 天內續強再看 NT$ 826.85。",
-        "stopLoss": "收盤跌破 NT$ 770.27 或走勢轉弱先退，若 2 天內都站不上 5 日線也要主動降部位。",
-        "exitWarning": "偏短打節奏：若在 5 天內沒有延續上攻，先減碼保留現金。 已有獲利時，以約 1% 報酬保護線作為最低停利參考。",
-        "positionSizing": "單筆風險建議控制在總資金 1.2%，以止損幅度 5.6% 推估，單檔資金上限約 21%。"
-      },
-      "backtest": []
-    },
-    {
-      "code": "6199",
-      "name": "天品",
-      "market": "上櫃",
-      "pe": null,
-      "tradeValue": 1702654000,
-      "score": 62,
-      "signal": "等待進場",
-      "latestDate": "2026-12-03",
-      "latestPrice": 175.5,
-      "change5d": 1.45,
-      "change10d": 1.74,
-      "change20d": 5.09,
-      "change60d": 82.62,
-      "metrics": {
-        "ma5": 174.4,
-        "ma10": 173.25,
-        "ma20": 170.85,
-        "ma60": 145.18,
-        "rsi14": 74.1,
-        "macd": 6.09,
-        "volume20d": 10540305,
-        "std20": 0.0088,
-        "std60": 0.0177,
-        "avg20TradeValue": 1797754712,
-        "maxRange20": 9.62,
-        "rsv60": 1,
-        "intentFactor60": 0.9712,
-        "momentum126_21": 79.7,
-        "nearYearHigh": 1,
-        "drawdown20": 0,
-        "priceActionScore": 15,
-        "maDeduct": 3,
-        "volumeRatio": 0.92,
-        "support": 156,
-        "resistance": 175.5,
-        "rewardRisk": 1.7,
-        "resistanceRoomPct": 0,
-        "patternScore": 0,
-        "stopPct": 5,
-        "strictRisk": false
-      },
-      "patterns": {
-        "score": 0,
-        "bias": "等待",
-        "bullish": [],
-        "bearish": [],
-        "watch": [
-          "箱型盤整偏窄，等待方向表態。"
-        ]
-      },
-      "overnight": {
-        "bias": "neutral",
-        "themes": [
-          "broad-market"
-        ],
-        "marketComposite": -0.05,
-        "techComposite": -1.63,
-        "taiwanComposite": -2.66,
-        "asiaComposite": 2.49,
-        "globalComposite": 0.97,
-        "groupImpacts": {},
-        "soxChange": -2.59,
-        "dowChange": 0.63
-      },
-      "marketFlow": {
-        "themes": [
-          "broad-market"
-        ],
-        "marketMove": 1.87,
-        "themeMove": -0.36,
-        "isHeadwind": false
-      },
-      "sellWarning": {
-        "score": 19,
+        "score": 22,
         "level": "中",
         "reasons": [
-          "RSI 74.1 過熱，追價風險增加。",
+          "近 20 日漲幅 38.2% 偏熱，易震盪。",
+          "反彈量比僅 0.3 倍，缺少放量確認。",
           "60 日相對位置 1.00 偏高，靠近短線高位。",
-          "價格行為出現壓力或假突破風險。"
+          "20 日波動偏高，單日回撤風險提高。"
         ],
         "action": "控制風險：先減碼到半倉，若 2 天內無法站回 5 日線則續降部位。"
       },
@@ -805,116 +902,117 @@
         "價格位於 20 日線上方，且 20 日線高於 60 日線，趨勢偏多。",
         "價格與 5 日線、20 日線維持多方排列，短中期動能一致。",
         "流動性足夠，進出場較不容易卡住。",
-        "近 10 日漲幅 1.7%，動能穩定且不過熱。",
-        "價格意圖因子 0.971 偏高，趨勢推進力道充足。",
-        "短期波動低於中期波動，結構較穩定。",
+        "價格意圖因子 0.528 偏高，趨勢推進力道充足。",
+        "RSI 51.3 位於健康強勢區。",
         "MACD 在零軸上方，動能結構偏多。",
-        "價格貼近 20 日線上方，適合順勢回測布局。",
+        "W 底（雙底）成形且突破頸線，屬偏多訊號。",
+        "下降楔形突破，偏向跌深反彈或趨勢反轉。",
+        "站上近期長黑高點，空方壓力區被突破。",
         "收盤價高於多條均線扣抵值，有利 5/10/20 日線延續上揚。",
-        "均線糾結後向上發散，屬等待表態後的偏多訊號。",
-        "拉回上揚 5 日線有撐，符合順勢拉回觀察。",
-        "日韓股市偏多（2.49%），有利亞洲資金情緒。",
-        "同市場當日平均上漲 1.87%，大盤環境順風。",
-        "動能(126-21) 79.7%，位於可延續區間。",
+        "上漲段推進明確且拉回幅度不深，趨勢角度仍偏健康。",
+        "全球股市風險偏好改善（1.38%），有利短線承接。",
+        "日韓股市偏多（3.28%），有利亞洲資金情緒。",
+        "同市場當日平均上漲 1.94%，大盤環境順風。",
+        "同族群當日平均上漲 1.86%，族群資金順風。",
+        "動能(126-21) 73.5%，位於可延續區間。",
         "預估風險報酬比約 1.7，符合先規劃停損再進場。"
       ],
       "risks": [
+        "量比 0.29 未放大，上漲缺少成交量確認。",
+        "近 20 日漲幅 38.2% 偏熱，短線震盪風險升高。",
         "60 日相對位置 1.00 過高，留意拉回風險。",
-        "RSI 74.1 偏高，留意高檔震盪。",
-        "收盤貼近近 25 日壓力，上方空間不足，需等有效突破後再追。",
-        "距離近 25 日壓力只剩 0.0%，追價風險報酬不佳。",
-        "台股 ADR/ETF 夜盤情緒偏弱（-2.66%），隔日台股開盤承壓。",
-        "20 日波動低於 2%，突破後月績效貢獻不足。"
+        "短期波動擴大，需降低部位避免情緒盤。",
+        "乖離 20 日線過大，短線易出現均值回歸。",
+        "量比約 0.3 倍，量能不足時突破容易失真。",
+        "此股屬上櫃、低流動性或高波動條件，需套用更嚴格的進場門檻。",
+        "20 日波動或單日振幅過大，容易出現假突破與停損擴大。"
       ],
       "plan": {
         "horizon": "建議持有 5 個交易日，若提前達標或轉弱可提早調整。",
-        "entry": "分批區間 NT$ 170.00 - 177.61。優先等回測 5 日線/20 日線或支撐區不破；若走突破，盤中突破近壓 NT$ 175.5 後才觸發，且不要追超過突破價約 6%。本版回測以 5 個交易日節奏為主，不過早被 5 日線洗出。",
-        "takeProfit": "先看 NT$ 185.15；收盤淨報酬曾達 3% 後，若自高點回落 5 個百分點則提前停利，5 天內續強再看 NT$ 190.42。",
-        "stopLoss": "收盤跌破 NT$ 166.72 或走勢轉弱先退，若 2 天內都站不上 5 日線也要主動降部位。",
+        "entry": "分批區間 NT$ 68.48 - 84.20。優先等回測 5 日線/20 日線或支撐區不破；若走突破，盤中突破近壓 NT$ 82.1 後才觸發，且不要追超過突破價約 6%。本版回測以 5 個交易日節奏為主，不過早被 5 日線洗出。",
+        "takeProfit": "先看 NT$ 100.15；收盤淨報酬曾達 3% 後，若自高點回落 5 個百分點則提前停利，5 天內續強再看 NT$ 109.40。",
+        "stopLoss": "收盤跌破 NT$ 67.79 或走勢轉弱先退，若 2 天內都站不上 5 日線也要主動降部位。",
         "exitWarning": "控制風險：先減碼到半倉，若 2 天內無法站回 5 日線則續降部位。 已有獲利時，以約 1% 報酬保護線作為最低停利參考。",
-        "positionSizing": "單筆風險建議控制在總資金 0.8%，以止損幅度 5% 推估，單檔資金上限約 16%。"
+        "positionSizing": "單筆風險建議控制在總資金 0.7%，以止損幅度 18.5% 推估，單檔資金上限約 8%。"
       },
       "backtest": []
     },
     {
-      "code": "6925",
-      "name": "意藍",
+      "code": "5230",
+      "name": "雷笛克光學",
       "market": "上櫃",
       "pe": null,
-      "tradeValue": 1771473000,
-      "score": 55,
+      "tradeValue": 127872200,
+      "score": 68,
       "signal": "等待進場",
-      "latestDate": "2026-12-03",
-      "latestPrice": 142,
-      "change5d": 25.11,
-      "change10d": 54.18,
-      "change20d": 29.68,
-      "change60d": 184,
+      "latestDate": "2026-12-04",
+      "latestPrice": 33.15,
+      "change5d": 13.14,
+      "change10d": 26.05,
+      "change20d": 30,
+      "change60d": 86.24,
       "metrics": {
-        "ma5": 128.1,
-        "ma10": 120.35,
-        "ma20": 111.43,
-        "ma60": 90.42,
-        "rsi14": 66.4,
-        "macd": 9.48,
-        "volume20d": 6332301,
-        "std20": 0.0711,
-        "std60": 0.0655,
-        "avg20TradeValue": 708111521,
-        "maxRange20": 21.7,
-        "rsv60": 1,
-        "intentFactor60": 0.5432,
-        "momentum126_21": 67.41,
-        "nearYearHigh": 1,
-        "drawdown20": 0,
-        "priceActionScore": 24,
+        "ma5": 32.99,
+        "ma10": 31.63,
+        "ma20": 31.83,
+        "ma60": 26.38,
+        "rsi14": 50.9,
+        "macd": 1.41,
+        "volume20d": 5346288,
+        "std20": 0.0757,
+        "std60": 0.0602,
+        "avg20TradeValue": 174295582,
+        "maxRange20": 17.24,
+        "rsv60": 0.784,
+        "intentFactor60": 0.2909,
+        "momentum126_21": 50.59,
+        "nearYearHigh": 0.89,
+        "drawdown20": -11.01,
+        "priceActionScore": 1,
         "maDeduct": 3,
-        "volumeRatio": 2.02,
-        "support": 86.5,
-        "resistance": 141.5,
+        "volumeRatio": 0.46,
+        "support": 22.95,
+        "resistance": 38.45,
         "rewardRisk": 1.7,
-        "resistanceRoomPct": -0.35,
+        "resistanceRoomPct": 15.99,
         "patternScore": 0,
-        "stopPct": 22.7,
+        "stopPct": 5.4,
         "strictRisk": true
       },
       "patterns": {
         "score": 0,
-        "bias": "等待",
+        "bias": "中性",
         "bullish": [],
         "bearish": [],
-        "watch": [
-          "擴散三角波動放大，先等止穩或明確突破。"
-        ]
+        "watch": []
       },
       "overnight": {
-        "bias": "neutral",
+        "bias": "tailwind",
         "themes": [
           "broad-market"
         ],
-        "marketComposite": -0.05,
-        "techComposite": -1.63,
-        "taiwanComposite": -2.66,
-        "asiaComposite": 2.49,
-        "globalComposite": 0.97,
+        "marketComposite": 0.11,
+        "techComposite": 2.3,
+        "taiwanComposite": -1.24,
+        "asiaComposite": 3.28,
+        "globalComposite": 1.38,
         "groupImpacts": {},
-        "soxChange": -2.59,
-        "dowChange": 0.63
+        "soxChange": 3.9,
+        "dowChange": -0.2
       },
       "marketFlow": {
         "themes": [
           "broad-market"
         ],
         "marketMove": 1.87,
-        "themeMove": -0.36,
+        "themeMove": 1.86,
         "isHeadwind": false
       },
       "sellWarning": {
-        "score": 23,
+        "score": 16,
         "level": "中",
         "reasons": [
-          "近 20 日漲幅 29.7% 偏熱，易震盪。",
-          "60 日相對位置 1.00 偏高，靠近短線高位。",
+          "近 20 日漲幅 30.0% 偏熱，易震盪。",
           "20 日波動偏高，單日回撤風險提高。",
           "價格行為出現壓力或假突破風險。"
         ],
@@ -924,161 +1022,37 @@
         "價格位於 20 日線上方，且 20 日線高於 60 日線，趨勢偏多。",
         "價格與 5 日線、20 日線維持多方排列，短中期動能一致。",
         "流動性足夠，進出場較不容易卡住。",
-        "價格意圖因子 0.543 偏高，趨勢推進力道充足。",
-        "RSI 66.4 位於健康強勢區。",
+        "價格意圖因子 0.291 偏高，趨勢推進力道充足。",
+        "60 日相對位置 0.78，接近強勢區但仍有空間。",
+        "RSI 50.9 位於健康強勢區。",
         "MACD 在零軸上方，動能結構偏多。",
-        "成交量高於 20 日均量，突破可信度提升。",
-        "站上近期長黑高點，空方壓力區被突破。",
+        "價格貼近 20 日線上方，適合順勢回測布局。",
         "收盤價高於多條均線扣抵值，有利 5/10/20 日線延續上揚。",
-        "拉回上揚 5 日線有撐，符合順勢拉回觀察。",
-        "上漲段推進明確且拉回幅度不深，趨勢角度仍偏健康。",
-        "量比約 2.0 倍且收盤不弱，代表當日資金有表態。",
-        "日韓股市偏多（2.49%），有利亞洲資金情緒。",
+        "全球股市風險偏好改善（1.38%），有利短線承接。",
+        "日韓股市偏多（3.28%），有利亞洲資金情緒。",
         "同市場當日平均上漲 1.87%，大盤環境順風。",
-        "動能(126-21) 67.4%，位於可延續區間。",
+        "同族群當日平均上漲 1.86%，族群資金順風。",
+        "動能(126-21) 50.6%，位於可延續區間。",
+        "接近年高 89.0%，強勢結構完整。",
         "預估風險報酬比約 1.7，符合先規劃停損再進場。"
       ],
       "risks": [
-        "近 20 日漲幅 29.7% 偏熱，短線震盪風險升高。",
-        "60 日相對位置 1.00 過高，留意拉回風險。",
-        "乖離 20 日線過大，短線易出現均值回歸。",
-        "收盤貼近近 25 日壓力，上方空間不足，需等有效突破後再追。",
-        "台股 ADR/ETF 夜盤情緒偏弱（-2.66%），隔日台股開盤承壓。",
+        "近 20 日漲幅 30.0% 偏熱，短線震盪風險升高。",
+        "短期波動擴大，需降低部位避免情緒盤。",
+        "接近近期長黑高點後仍壓回，空方壓力尚未解除。",
+        "近 20 日回檔 -11.0%，波動風險提高。",
         "此股屬上櫃、低流動性或高波動條件，需套用更嚴格的進場門檻。",
         "20 日波動或單日振幅過大，容易出現假突破與停損擴大。"
       ],
       "plan": {
         "horizon": "建議持有 5 個交易日，若提前達標或轉弱可提早調整。",
-        "entry": "分批區間 NT$ 110.88 - 143.70。優先等回測 5 日線/20 日線或支撐區不破；若走突破，盤中突破近壓 NT$ 141.5 後才觸發，且不要追超過突破價約 6%。本版回測以 5 個交易日節奏為主，不過早被 5 日線洗出。",
-        "takeProfit": "先看 NT$ 177.46；收盤淨報酬曾達 3% 後，若自高點回落 5 個百分點則提前停利，5 天內續強再看 NT$ 196.80。",
-        "stopLoss": "收盤跌破 NT$ 109.76 或走勢轉弱先退，若 2 天內都站不上 5 日線也要主動降部位。",
+        "entry": "分批區間 NT$ 31.67 - 33.55。優先等回測 5 日線/20 日線或支撐區不破；若走突破，盤中突破近壓 NT$ 38.45 後才觸發，且不要追超過突破價約 6%。本版回測以 5 個交易日節奏為主，不過早被 5 日線洗出。",
+        "takeProfit": "先看 NT$ 35.13；收盤淨報酬曾達 3% 後，若自高點回落 5 個百分點則提前停利，5 天內續強再看 NT$ 36.21。",
+        "stopLoss": "收盤跌破 NT$ 31.35 或走勢轉弱先退，若 2 天內都站不上 5 日線也要主動降部位。",
         "exitWarning": "控制風險：先減碼到半倉，若 2 天內無法站回 5 日線則續降部位。 已有獲利時，以約 1% 報酬保護線作為最低停利參考。",
-        "positionSizing": "單筆風險建議控制在總資金 0.7%，以止損幅度 22.7% 推估，單檔資金上限約 8%。"
+        "positionSizing": "單筆風險建議控制在總資金 0.7%，以止損幅度 5.4% 推估，單檔資金上限約 13%。"
       },
       "backtest": []
-    },
-    {
-      "code": "2466",
-      "name": "冠西電",
-      "market": "上市",
-      "pe": null,
-      "tradeValue": 2580969369,
-      "score": 50,
-      "signal": "等待進場",
-      "latestDate": "2026-12-03",
-      "latestPrice": 418,
-      "change5d": 27.05,
-      "change10d": 3.47,
-      "change20d": 40.5,
-      "change60d": 330.04,
-      "metrics": {
-        "ma5": 405,
-        "ma10": 389.45,
-        "ma20": 389.4,
-        "ma60": 256.83,
-        "rsi14": 53.4,
-        "macd": 30.91,
-        "volume20d": 2968463,
-        "std20": 0.0778,
-        "std60": 0.068,
-        "avg20TradeValue": 1144330680,
-        "maxRange20": 21.67,
-        "rsv60": 0.944,
-        "intentFactor60": 0.8604,
-        "momentum126_21": 506.42,
-        "nearYearHigh": 0.957,
-        "drawdown20": -4.35,
-        "priceActionScore": 17,
-        "maDeduct": 3,
-        "volumeRatio": 1.14,
-        "support": 268,
-        "resistance": 477,
-        "rewardRisk": 1.64,
-        "resistanceRoomPct": 14.11,
-        "patternScore": 0,
-        "stopPct": 8.2,
-        "strictRisk": true
-      },
-      "patterns": {
-        "score": 0,
-        "bias": "中性",
-        "bullish": [],
-        "bearish": [],
-        "watch": []
-      },
-      "overnight": {
-        "bias": "neutral",
-        "themes": [
-          "broad-market"
-        ],
-        "marketComposite": -0.05,
-        "techComposite": -1.63,
-        "taiwanComposite": -2.66,
-        "asiaComposite": 2.49,
-        "globalComposite": 0.97,
-        "groupImpacts": {},
-        "soxChange": -2.59,
-        "dowChange": 0.63
-      },
-      "marketFlow": {
-        "themes": [
-          "broad-market"
-        ],
-        "marketMove": -2.33,
-        "themeMove": -0.36,
-        "isHeadwind": true
-      },
-      "sellWarning": {
-        "score": 10,
-        "level": "低",
-        "reasons": [
-          "近 20 日漲幅 40.5% 偏熱，易震盪。",
-          "20 日波動偏高，單日回撤風險提高。"
-        ],
-        "action": "提高警戒：保留核心部位，5-10 天內若量價轉弱就先出一半。"
-      },
-      "reasons": [
-        "價格位於 20 日線上方，且 20 日線高於 60 日線，趨勢偏多。",
-        "價格與 5 日線、20 日線維持多方排列，短中期動能一致。",
-        "流動性足夠，進出場較不容易卡住。",
-        "價格意圖因子 0.860 偏高，趨勢推進力道充足。",
-        "60 日相對位置 0.94，接近強勢區但仍有空間。",
-        "RSI 53.4 位於健康強勢區。",
-        "MACD 在零軸上方，動能結構偏多。",
-        "收盤價高於多條均線扣抵值，有利 5/10/20 日線延續上揚。",
-        "拉回上揚 5 日線有撐，符合順勢拉回觀察。",
-        "20 日線附近守穩，中短期防守線明確。",
-        "日韓股市偏多（2.49%），有利亞洲資金情緒。",
-        "接近年高 95.7%，強勢結構完整。",
-        "預估風險報酬比約 1.6，符合先規劃停損再進場。"
-      ],
-      "risks": [
-        "近 20 日漲幅 40.5% 偏熱，短線震盪風險升高。",
-        "台股 ADR/ETF 夜盤情緒偏弱（-2.66%），隔日台股開盤承壓。",
-        "同市場當日平均下跌 -2.33%，大盤環境逆風。",
-        "動能(126-21) 506.4% 過熱，留意回檔。",
-        "此股屬上櫃、低流動性或高波動條件，需套用更嚴格的進場門檻。",
-        "20 日波動或單日振幅過大，容易出現假突破與停損擴大。"
-      ],
-      "plan": {
-        "horizon": "建議持有 5 個交易日，若提前達標或轉弱可提早調整。",
-        "entry": "分批區間 NT$ 387.45 - 423.02。優先等回測 5 日線/20 日線或支撐區不破；若走突破，盤中突破近壓 NT$ 477 後才觸發，且不要追超過突破價約 6%。本版回測以 5 個交易日節奏為主，不過早被 5 日線洗出。",
-        "takeProfit": "先看 NT$ 455.89；收盤淨報酬曾達 3% 後，若自高點回落 5 個百分點則提前停利，5 天內續強再看 NT$ 474.62。",
-        "stopLoss": "收盤跌破 NT$ 383.56 或走勢轉弱先退，若 2 天內都站不上 5 日線也要主動降部位。",
-        "exitWarning": "偏短打節奏：若在 5 天內沒有延續上攻，先減碼保留現金。 已有獲利時，以約 1% 報酬保護線作為最低停利參考。",
-        "positionSizing": "單筆風險建議控制在總資金 0.7%，以止損幅度 8.2% 推估，單檔資金上限約 8%。"
-      },
-      "backtest": [
-        {
-          "date": "2026-09-22",
-          "signalScore": 94,
-          "entryPrice": 115.5,
-          "return3d": -1.73,
-          "return10d": 71.86,
-          "maxGain10d": 71.86,
-          "maxDrawdown10d": -1.73
-        }
-      ]
     }
   ],
   "warnings": [
